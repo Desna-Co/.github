@@ -51,7 +51,7 @@ Go live in minutes
  3. add your info, style the chat, activate
 Sounds like your brand, not a generic chatbot
 
-## [<img alt="تیکتین" width="20" height="20" src="https:\\ticketinapp.ir/logo-modern.svg"> Ticketin](https://ticketinapp.ir/)
+## [<img alt="تیکتین" width="20" height="20" src="https://ticketinapp.ir/logo-modern.svg"> Ticketin](https://ticketinapp.ir/)
 
 _**Tickets, projects, teams, and reports in one place**_
 
